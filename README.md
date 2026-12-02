@@ -2,6 +2,8 @@
 
 A browser-playable Next.js action-minesweeper game.
 
+Play online: https://mingsit.github.io/minesweeper-game/
+
 ## Run
 
 ```bash
@@ -17,6 +19,8 @@ Open http://localhost:3000
 npm run build
 npm start
 ```
+
+Pushes to `main` deploy the static game to GitHub Pages through `.github/workflows/deploy-pages.yml`.
 
 ## Rules
 
